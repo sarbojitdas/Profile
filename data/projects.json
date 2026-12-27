@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Enterprise Code Assistant",
+    "category": "Generative AI / Developer Tools",
+    "description": "A Streamlit code assistant that indexes a GitHub repository, answers questions grounded in its codebase, and analyzes pasted code for bugs and suggested corrections.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "LangChain", "ChromaDB", "FAISS", "Hugging Face Embeddings", "Groq"],
+    "github": "https://github.com/sarbojitdas/Enterprise_Code_Assistant",
+    "demo": "",
+    "status": "Completed"
+  },
+  {
+    "title": "Medical RAG App",
+    "category": "Generative AI / Healthcare",
+    "description": "A Streamlit medical-document assistant that ingests an uploaded report or prescription PDF and answers clinical questions using a retrieval-augmented pipeline. The interface states that it is decision support, not a medical diagnosis tool.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "LangChain", "Sentence Transformers", "FAISS", "PyPDF"],
+    "github": "https://github.com/sarbojitdas/Medical_RAG_App",
+    "demo": "https://medical-rag-app.streamlit.app/",
+    "status": "Completed"
+  },
+  {
+    "title": "Ultra Doc Intelligence",
+    "category": "Generative AI / Document Intelligence",
+    "description": "A PDF document intelligence app with document-grounded question answering, answer confidence, guardrails, and structured data extraction, using a FastAPI backend and Streamlit interface.",
+    "image": "",
+    "technologies": ["Python", "FastAPI", "Streamlit", "LangChain", "Groq", "Sentence Transformers", "FAISS"],
+    "github": "https://github.com/sarbojitdas/Ultra_Doc_Intelligence",
+    "demo": "",
+    "status": "Completed"
+  },
+  {
+    "title": "RAG Conversational Q&A Chatbot",
+    "category": "RAG / Conversational AI",
+    "description": "A Streamlit chatbot that accepts multiple PDF files, retrieves relevant document passages, and answers questions with a history-aware RAG chain and per-session chat history.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "LangChain", "Groq", "Hugging Face Embeddings", "Chroma", "PyPDF"],
+    "github": "https://github.com/sarbojitdas/RAG_Conversational_QandA_Chatbot",
+    "demo": "",
+    "status": "Completed"
+  },
+  {
+    "title": "RAG Document Q&A Chatbot",
+    "category": "RAG / Document Intelligence",
+    "description": "A Streamlit question-answering app that indexes PDFs from its researchpapers folder and answers questions from retrieved document context using a local FAISS vector store.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "LangChain", "Groq", "Ollama Embeddings", "FAISS", "PyPDF"],
+    "github": "https://github.com/sarbojitdas/RAG_Document_QandA_Chatbot",
+    "demo": "",
+    "status": "Completed"
+  },
+  {
+    "title": "Groq Simple Chatbot",
+    "category": "Generative AI / LLM",
+    "description": "A compact Streamlit chatbot that sends a user prompt through a LangChain prompt-and-output-parser pipeline to the Groq-hosted Llama 3.1 8B Instant model.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "LangChain", "Groq API", "Llama 3.1"],
+    "github": "https://github.com/sarbojitdas/Groq_Simple_Chatbot",
+    "demo": "",
+    "status": "Completed"
+  },
+  {
+    "title": "Hugging Face Simple Chatbot",
+    "category": "Generative AI / NLP",
+    "description": "A Streamlit question-answering interface that calls chat models through the Hugging Face Inference API, with selectable models and controls for temperature and response length.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "LangChain", "Hugging Face Inference API", "Hugging Face Hub"],
+    "github": "https://github.com/sarbojitdas/Huggingface_Simple_Chatbot",
+    "demo": "",
+    "status": "Completed"
+  },
+  {
+    "title": "Sensor Anomaly Detector",
+    "category": "Machine Learning / Industrial AI",
+    "description": "A Streamlit tool that trains a dense autoencoder on uploaded timestamped sensor CSV data, flags high reconstruction errors, visualizes anomalies, and can request Groq-generated root-cause explanations.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "TensorFlow", "Keras", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Groq"],
+    "github": "https://github.com/sarbojitdas/Sensor_Anomaly_detector",
+    "demo": "https://sensor-anomaly-detector.streamlit.app/",
+    "status": "Completed"
+  },
+  {
+    "title": "Energy Analytics Platform",
+    "category": "Data Analytics / Energy",
+    "description": "An interactive Streamlit dashboard for city-level energy consumption exploration, weather inputs, time-series decomposition, forecasting with statistical and machine-learning models, and autoencoder anomaly detection.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "Pandas", "Prophet", "ARIMA", "SARIMA", "Scikit-learn", "XGBoost", "TensorFlow", "Open-Meteo API"],
+    "github": "https://github.com/sarbojitdas/Energy_Analytics_Platform",
+    "demo": "https://energy-analytics-platform.streamlit.app/",
+    "status": "Completed"
+  },
+  {
+    "title": "Air Quality Analysis",
+    "category": "Data Science / Environmental Analytics",
+    "description": "A Streamlit dashboard that explores station-level AQI history with city and station filters, plots AQI trends, compares polluted stations, maps city summaries, and predicts AQI from selected time features.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "Pandas", "NumPy", "Scikit-learn", "Plotly", "Pickle"],
+    "github": "https://github.com/sarbojitdas/Air_Quality_Analysis",
+    "demo": "https://air-quality-index-analysis.streamlit.app/",
+    "status": "Completed"
+  },
+  {
+    "title": "Business Sentiment Analysis",
+    "category": "NLP / Sentiment Analysis",
+    "description": "A Streamlit app that scores customer feedback as positive, neutral, or negative with VADER, then optionally uses Groq to generate industry-specific business insight from the text.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "NLTK VADER", "Groq API", "python-dotenv"],
+    "github": "https://github.com/sarbojitdas/Business_Sentiment_Analysis_App",
+    "demo": "https://business-sentiment-analysis-web-app.streamlit.app/",
+    "status": "Completed"
+  },
+  {
+    "title": "LSTM Predictor",
+    "category": "Deep Learning / NLP",
+    "description": "A Streamlit next-word prediction app that encodes a text prompt with a saved tokenizer and uses a trained LSTM model to predict the next word in the sequence.",
+    "image": "",
+    "technologies": ["Python", "Streamlit", "TensorFlow", "Keras", "NumPy", "Pickle"],
+    "github": "https://github.com/sarbojitdas/LSTM_Predictor",
+    "demo": "",
+    "status": "Completed"
+  }
+]
